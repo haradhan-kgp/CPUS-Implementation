@@ -1,10 +1,6 @@
 /*
  * cpus.c -- CPUS: Code-based PQ-secure User-Server authentication
  *           with a REAL (unoptimised) RQC-I implementation.
- *
- * Build:  gcc -O2 -march=native cpus.c -o cpus -lcrypto
- *         (-march=native enables PCLMULQDQ; without it a portable
- *          shift-and-add multiplier is used and everything is ~10x slower)
  */
 #include <stdio.h>
 #include <stdlib.h>
