@@ -87,9 +87,4 @@ Expected for each model: both `not attacker(secret...)` lines `is true`, both
 `inj-event(...)` lines `is true`, and both `not event(...)` lines `is false`
 (accepting events are reachable).
 
-Assumption: `ID_U` is a high-entropy value known only to the user and the server.
-The models are symbolic, use one registered user, and do not model pseudonym
-rotation (covered by the C tests).
-
-
 
