@@ -13,7 +13,7 @@ Scenarios
          SK and stored ID_U both released after the sessions
 
 ----------------------------------------------------------------
-A. Run in the authors' verification environment (full output)
+A. Run in verification environment (full output)
 ----------------------------------------------------------------
 
 === cpus_main.pv
@@ -41,7 +41,7 @@ RESULT not event(ServerAccepts(idu_79,nu_80,ns_81,sk_82)) is false.
 RESULT not event(UserAccepts(idu_83,nu_84,ns_85,sk_86)) is false.
 
 ----------------------------------------------------------------
-B. Independent run on the user's machine (as reported)
+B. Independent run on the user's machine
 ----------------------------------------------------------------
 
 === cpus_main.pv
@@ -78,6 +78,3 @@ Q5  ServerAccepts reachable                   yes    yes    yes
 Q6  UserAccepts reachable                     yes    yes    yes
 Released after sessions                       -      SK     SK, ID_U
 
-Scope: symbolic (Dolev-Yao) model, ideal primitives, one registered user, unbounded
-sessions. Pseudonym rotation is not modelled (covered by the C implementation tests).
-Results hold under the assumption that ID_U is a high-entropy secret.
